@@ -117,7 +117,7 @@
           },
           {
             "bulan": "Nov",
-            "murid": 86.6
+            "murid": 86.5
           }
         ],
         "ikut_kelas": [
@@ -151,11 +151,11 @@
           },
           {
             "kelas": "6 BIJAK",
-            "peratus": 90.8
+            "peratus": 90.7
           },
           {
             "kelas": "PRASEKOLAH",
-            "peratus": 89.7
+            "peratus": 89.5
           }
         ],
         "harian": [
@@ -19757,12 +19757,12 @@
           },
           {
             "tarikh": "2026-11-30",
-            "hadir": 92,
-            "tidak_hadir": 34,
-            "ditanda": 126,
-            "belum_ditanda": 98,
+            "hadir": 126,
+            "tidak_hadir": 48,
+            "ditanda": 174,
+            "belum_ditanda": 50,
             "jumlah": 224,
-            "peratus": 73,
+            "peratus": 72.4,
             "ikut_kelas": [
               {
                 "kelas": "1 BIJAK",
@@ -19829,32 +19829,32 @@
               },
               {
                 "kelas": "6 BIJAK",
-                "hadir": 0,
-                "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 29,
+                "hadir": 24,
+                "tidak_hadir": 5,
+                "ditanda": 29,
+                "belum_ditanda": 0,
                 "jumlah": 29,
-                "peratus": null
+                "peratus": 82.8
               },
               {
                 "kelas": "PRASEKOLAH",
-                "hadir": 0,
-                "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 19,
+                "hadir": 10,
+                "tidak_hadir": 9,
+                "ditanda": 19,
+                "belum_ditanda": 0,
                 "jumlah": 19,
-                "peratus": null
+                "peratus": 52.6
               }
             ]
           }
         ],
         "hari_ini": {
           "tarikh": "2026-11-30",
-          "dikemaskini": "08:17",
-          "hadir": 92,
-          "tidak_hadir": 34,
-          "ditanda": 126,
-          "peratus": 73,
+          "dikemaskini": "09:16",
+          "hadir": 126,
+          "tidak_hadir": 48,
+          "ditanda": 174,
+          "peratus": 72.4,
           "ikut_kelas": [
             {
               "kelas": "1 BIJAK",
@@ -19879,6 +19879,16 @@
             {
               "kelas": "5 CERDIK",
               "tidak_hadir": 5,
+              "ditanda": 19
+            },
+            {
+              "kelas": "6 BIJAK",
+              "tidak_hadir": 5,
+              "ditanda": 29
+            },
+            {
+              "kelas": "PRASEKOLAH",
+              "tidak_hadir": 9,
               "ditanda": 19
             }
           ]
