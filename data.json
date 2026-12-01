@@ -121,7 +121,7 @@
           },
           {
             "bulan": "Dis",
-            "murid": 85.8
+            "murid": 84.6
           }
         ],
         "ikut_kelas": [
@@ -159,7 +159,7 @@
           },
           {
             "kelas": "PRASEKOLAH",
-            "peratus": 89.5
+            "peratus": 89.4
           }
         ],
         "harian": [
@@ -19853,12 +19853,12 @@
           },
           {
             "tarikh": "2026-12-01",
-            "hadir": 151,
-            "tidak_hadir": 25,
-            "ditanda": 176,
-            "belum_ditanda": 48,
+            "hadir": 165,
+            "tidak_hadir": 30,
+            "ditanda": 195,
+            "belum_ditanda": 29,
             "jumlah": 224,
-            "peratus": 85.8,
+            "peratus": 84.6,
             "ikut_kelas": [
               {
                 "kelas": "1 BIJAK",
@@ -19934,23 +19934,23 @@
               },
               {
                 "kelas": "PRASEKOLAH",
-                "hadir": 0,
-                "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 19,
+                "hadir": 14,
+                "tidak_hadir": 5,
+                "ditanda": 19,
+                "belum_ditanda": 0,
                 "jumlah": 19,
-                "peratus": null
+                "peratus": 73.7
               }
             ]
           }
         ],
         "hari_ini": {
           "tarikh": "2026-12-01",
-          "dikemaskini": "08:16",
-          "hadir": 151,
-          "tidak_hadir": 25,
-          "ditanda": 176,
-          "peratus": 85.8,
+          "dikemaskini": "08:47",
+          "hadir": 165,
+          "tidak_hadir": 30,
+          "ditanda": 195,
+          "peratus": 84.6,
           "ikut_kelas": [
             {
               "kelas": "1 BIJAK",
@@ -19985,6 +19985,11 @@
             {
               "kelas": "5 CERDIK",
               "tidak_hadir": 2,
+              "ditanda": 19
+            },
+            {
+              "kelas": "PRASEKOLAH",
+              "tidak_hadir": 5,
               "ditanda": 19
             }
           ]
