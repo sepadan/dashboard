@@ -121,7 +121,7 @@
           },
           {
             "bulan": "Dis",
-            "murid": 87.1
+            "murid": 87.3
           }
         ],
         "ikut_kelas": [
@@ -135,7 +135,7 @@
           },
           {
             "kelas": "2 CERDIK",
-            "peratus": 91.4
+            "peratus": 91.3
           },
           {
             "kelas": "3 BIJAK",
@@ -20037,12 +20037,12 @@
           },
           {
             "tarikh": "2026-12-03",
-            "hadir": 63,
-            "tidak_hadir": 7,
-            "ditanda": 70,
-            "belum_ditanda": 154,
+            "hadir": 110,
+            "tidak_hadir": 13,
+            "ditanda": 123,
+            "belum_ditanda": 101,
             "jumlah": 224,
-            "peratus": 90,
+            "peratus": 89.4,
             "ikut_kelas": [
               {
                 "kelas": "1 BIJAK",
@@ -20064,21 +20064,21 @@
               },
               {
                 "kelas": "2 CERDIK",
-                "hadir": 0,
-                "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 24,
+                "hadir": 20,
+                "tidak_hadir": 4,
+                "ditanda": 24,
+                "belum_ditanda": 0,
                 "jumlah": 24,
-                "peratus": null
+                "peratus": 83.3
               },
               {
                 "kelas": "3 BIJAK",
-                "hadir": 0,
-                "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 29,
+                "hadir": 27,
+                "tidak_hadir": 2,
+                "ditanda": 29,
+                "belum_ditanda": 0,
                 "jumlah": 29,
-                "peratus": null
+                "peratus": 93.1
               },
               {
                 "kelas": "4 BIJAK",
@@ -20130,12 +20130,22 @@
         ],
         "hari_ini": {
           "tarikh": "2026-12-03",
-          "dikemaskini": "11:46",
-          "hadir": 63,
-          "tidak_hadir": 7,
-          "ditanda": 70,
-          "peratus": 90,
+          "dikemaskini": "12:16",
+          "hadir": 110,
+          "tidak_hadir": 13,
+          "ditanda": 123,
+          "peratus": 89.4,
           "ikut_kelas": [
+            {
+              "kelas": "2 CERDIK",
+              "tidak_hadir": 4,
+              "ditanda": 24
+            },
+            {
+              "kelas": "3 BIJAK",
+              "tidak_hadir": 2,
+              "ditanda": 29
+            },
             {
               "kelas": "4 BIJAK",
               "tidak_hadir": 1,
