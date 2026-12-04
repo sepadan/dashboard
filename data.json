@@ -121,7 +121,7 @@
           },
           {
             "bulan": "Dis",
-            "murid": 88.2
+            "murid": 89.2
           }
         ],
         "ikut_kelas": [
@@ -20037,12 +20037,12 @@
           },
           {
             "tarikh": "2026-12-03",
-            "hadir": 110,
+            "hadir": 133,
             "tidak_hadir": 13,
-            "ditanda": 123,
-            "belum_ditanda": 101,
+            "ditanda": 146,
+            "belum_ditanda": 78,
             "jumlah": 224,
-            "peratus": 89.4,
+            "peratus": 91.1,
             "ikut_kelas": [
               {
                 "kelas": "1 BIJAK",
@@ -20055,12 +20055,12 @@
               },
               {
                 "kelas": "2 BIJAK",
-                "hadir": 0,
+                "hadir": 23,
                 "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 23,
+                "ditanda": 23,
+                "belum_ditanda": 0,
                 "jumlah": 23,
-                "peratus": null
+                "peratus": 100
               },
               {
                 "kelas": "2 CERDIK",
@@ -20129,12 +20129,12 @@
           },
           {
             "tarikh": "2026-12-04",
-            "hadir": 29,
-            "tidak_hadir": 0,
-            "ditanda": 29,
-            "belum_ditanda": 195,
+            "hadir": 80,
+            "tidak_hadir": 4,
+            "ditanda": 84,
+            "belum_ditanda": 140,
             "jumlah": 224,
-            "peratus": 100,
+            "peratus": 95.2,
             "ikut_kelas": [
               {
                 "kelas": "1 BIJAK",
@@ -20147,12 +20147,12 @@
               },
               {
                 "kelas": "2 BIJAK",
-                "hadir": 0,
-                "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 23,
+                "hadir": 20,
+                "tidak_hadir": 3,
+                "ditanda": 23,
+                "belum_ditanda": 0,
                 "jumlah": 23,
-                "peratus": null
+                "peratus": 87
               },
               {
                 "kelas": "2 CERDIK",
@@ -20174,12 +20174,12 @@
               },
               {
                 "kelas": "4 BIJAK",
-                "hadir": 0,
-                "tidak_hadir": 0,
-                "ditanda": 0,
-                "belum_ditanda": 32,
+                "hadir": 31,
+                "tidak_hadir": 1,
+                "ditanda": 32,
+                "belum_ditanda": 0,
                 "jumlah": 32,
-                "peratus": null
+                "peratus": 96.9
               },
               {
                 "kelas": "5 BIJAK",
@@ -20222,12 +20222,23 @@
         ],
         "hari_ini": {
           "tarikh": "2026-12-04",
-          "dikemaskini": "08:46",
-          "hadir": 29,
-          "tidak_hadir": 0,
-          "ditanda": 29,
-          "peratus": 100,
-          "ikut_kelas": []
+          "dikemaskini": "09:46",
+          "hadir": 80,
+          "tidak_hadir": 4,
+          "ditanda": 84,
+          "peratus": 95.2,
+          "ikut_kelas": [
+            {
+              "kelas": "2 BIJAK",
+              "tidak_hadir": 3,
+              "ditanda": 23
+            },
+            {
+              "kelas": "4 BIJAK",
+              "tidak_hadir": 1,
+              "ditanda": 32
+            }
+          ]
         }
       },
       "akademik": {
